@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Terminal, Server, Shield } from "lucide-react";
+import { Terminal, Cloud, Server, Rocket } from "lucide-react";
 import Button from "../components/ui/Button";
 import TerminalWindow from "../components/ui/TerminalWindow";
 import Typewriter from "../components/ui/Typewriter";
@@ -74,11 +74,12 @@ const Home = () => {
       </section>
 
       {/* Services Grid (DevOps Style) */}
-      <section className="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {[
-          { icon: Terminal, title: "Infrastructure as Code", desc: "Terraform & Ansible for reproducible environments." },
-          { icon: Server, title: "Backend Systems", desc: "High-performance APIs with FastAPI & Go." },
-          { icon: Shield, title: "Site Reliability", desc: "Monitoring, alerting, and incident response." }
+          { icon: Cloud, title: "Cloud Infrastructure", desc: "Hands-on with AWS (EC2, S3, IAM) and Linux-based systems in production environments." },
+          { icon: Terminal, title: "Automation & Scripting", desc: "Python-based automation for workflows, system tasks, and operational efficiency." },
+          { icon: Server, title: "Containerization & Systems", desc: "Docker fundamentals, system-level debugging, and working with distributed environments." },
+          { icon: Rocket, title: "Learning & Scaling", desc: "Actively building skills in Kubernetes, CI/CD, and infrastructure design." }
         ].map((item, i) => (
           <motion.div
             key={i}
@@ -86,7 +87,7 @@ const Home = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.1 }}
-            className="p-6 border border-slate-800 bg-slate-900/50 hover:border-cyan-500/50 transition-colors group"
+            className="p-6 border border-slate-800 bg-slate-900/50 hover:border-cyan-500/50 transition-colors group flex flex-col items-start text-left"
           >
             <item.icon className="w-8 h-8 text-cyan-500 mb-4 group-hover:scale-110 transition-transform" />
             <h3 className="text-xl font-bold text-slate-100 mb-2 font-mono">{item.title}</h3>

@@ -1,6 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Github, Linkedin, Mail, Terminal } from "lucide-react";
+import { Menu, X, Github, Linkedin, Mail, Terminal, Twitter } from "lucide-react";
 import { useState } from "react";
 import Button from "./ui/Button";
 import { cn } from "../lib/utils";
@@ -94,12 +94,13 @@ const Footer = () => (
         <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2 text-slate-500 text-xs font-mono">
                 <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                System Operational | v2026.02
+                System Operational | v2026.04
             </div>
             <div className="flex space-x-6">
-                <a href="#" className="text-slate-500 hover:text-cyan-400 transition"><Github className="w-5 h-5" /></a>
-                <a href="#" className="text-slate-500 hover:text-cyan-400 transition"><Linkedin className="w-5 h-5" /></a>
-                <a href="#" className="text-slate-500 hover:text-cyan-400 transition"><Mail className="w-5 h-5" /></a>
+                <a href="https://github.com/NotIshaan" target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-cyan-400 transition"><Github className="w-5 h-5" /></a>
+                <a href="https://x.com/ishaanbcodes" target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-cyan-400 transition"><Twitter className="w-5 h-5" /></a>
+                <a href="https://www.linkedin.com/in/ishaanbhadrike/" target="_blank" rel="noopener noreferrer" className="text-slate-500 hover:text-cyan-400 transition"><Linkedin className="w-5 h-5" /></a>
+                <a href="/contact" className="text-slate-500 hover:text-cyan-400 transition"><Mail className="w-5 h-5" /></a>
             </div>
         </div>
     </footer>

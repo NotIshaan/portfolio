@@ -1,107 +1,136 @@
 # Full-Stack Portfolio Website
 
-A modern full-stack developer portfolio built with React (Vite) on the frontend and FastAPI on the backend.  
-This project is intentionally developed in structured stages to reflect real-world engineering and DevOps practices.
+A production-ready full-stack portfolio built with **React (Vite)** on the frontend and **FastAPI** on the backend, backed by **PostgreSQL** and deployed across modern cloud platforms.
 
----
+This project is developed in structured stages to reflect real-world software engineering, DevOps workflows, and cloud deployment practices.
 
 ## Architecture Overview
 
 This repository follows a monorepo structure:
 
-    portfolio/
-    ├── frontend/   → React + Vite + Tailwind CSS
-    ├── backend/    → FastAPI REST API
-    └── README.md
-
----
+```text
+portfolio/
+├── frontend/   # React + Vite + Tailwind CSS (Vercel)
+├── backend/    # FastAPI REST API (Render)
+├── db/         # SQL schema and seed scripts
+└── README.md
+```
 
 ## Tech Stack
 
 ### Frontend
-- React
-- Vite
-- Tailwind CSS
-- React Router
-- JavaScript
+- **React**
+- **Vite**
+- **Tailwind CSS**
+- **React Router**
+- **JavaScript**
 
 ### Backend
-- FastAPI
-- Python
-- RESTful APIs
+- **FastAPI**
+- **Python**
+- **RESTful APIs**
+- **psycopg2** (PostgreSQL integration)
 
-### DevOps (Planned / In Progress)
-- Docker
-- Docker Compose
-- CI/CD pipelines
-- Cloud deployment
+### Database
+- **PostgreSQL** (Render)
+- Custom schema (`portfolio_schema`)
+- Seeded production data
 
----
+### Deployment & DevOps
+- **Vercel** (Frontend Hosting)
+- **Render** (Backend + Database)
+- **Environment Variables** (Vite + Render)
+- **Docker** (local development)
+- **Docker Compose** (local orchestration)
+
+## Live Architecture
+
+**User** → **Vercel (Frontend)**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓ *API Calls*  
+**Render (FastAPI Backend)**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓  
+**Render PostgreSQL (Database)**
+
+## Features
+- Dynamic experience and project rendering from database
+- REST API-driven frontend
+- Contact form with backend persistence
+- Health check endpoint for service monitoring
+- Cold-start mitigation via frontend ping
+- Environment-based configuration (dev vs production)
 
 ## Project Stages
 
 ### Stage 1: Local Full-Stack Setup (Completed)
-- Frontend and backend running locally
-- REST API integration working
-- Experience and skills rendered dynamically
-- Clean Git history and GitHub repository
+- Frontend + backend integration
+- REST APIs functional
+- Dynamic UI rendering from backend
+- Clean project structure
 
-### Stage 2: Containerization (Planned)
-- Dockerize frontend and backend
-- Docker Compose for local orchestration
-- Environment-based configuration
+### Stage 2: Containerization (Completed)
+- Dockerized backend
+- Docker Compose for local PostgreSQL + backend
+- Environment variable-based configuration
 
-### Stage 3: CI/CD & Cloud Deployment (Planned)
-- Automated builds on every commit
-- Container image creation
-- Cloud deployment using industry best practices
+### Stage 3: Cloud Deployment (Completed)
+- Frontend deployed on Vercel
+- Backend deployed on Render (Docker)
+- PostgreSQL hosted on Render
+- Production environment variables configured
+- CORS and networking configured
 
----
+### Stage 4: CI/CD & Production Hardening (In Progress)
+- Automated builds and deployments
+- Database migration strategy (planned)
+- Monitoring and logging improvements
+- Performance optimization
 
 ## Running the Project Locally
 
 ### Frontend
-
-    cd frontend
-    npm install
-    npm run dev
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
 ### Backend
+```bash
+cd backend
+uvicorn main:app --reload
+```
 
-    cd backend
-    uvicorn main:app --reload
-
-The frontend consumes data from the backend using REST APIs.
-
----
+### With Docker (Recommended)
+```bash
+docker-compose up --build
+```
 
 ## Deployment
+- **Frontend**: Vercel
+- **Backend**: Render (Docker-based deployment)
+- **Database**: Render PostgreSQL
 
-- Frontend will be deployed using Vercel
-- Backend deployment will be handled in later stages
-- CI/CD will be introduced progressively
-
----
+> [!NOTE]
+> Environment variables are used for secure configuration across environments.
 
 ## Why This Project Exists
 
-This project is not just a portfolio website.
-
-It is designed to:
-- Follow real-world engineering workflows
-- Avoid premature optimization
-- Demonstrate practical DevOps and Cloud knowledge
-- Evolve incrementally like production systems
-
----
+This is not just a portfolio website. It is designed to:
+- Reflect real-world backend + cloud architecture
+- Demonstrate deployment across multiple platforms
+- Practice debugging production issues (CORS, environment variables, database schema mismatches)
+- Build hands-on experience with DevOps workflows
+- Evolve incrementally like a production system
 
 ## Author
 
-Ishaan  
-B.Tech in Computer Science  
-Focused on CloudOps, DevOps, and ML-adjacent roles
+**Ishaan**  
+*B.Tech in Computer Science*  
+Focused on CloudOps, DevOps, SRE, and ML-adjacent roles
 
----
+## Status
 
-This repository is actively evolving as part of a structured learning and deployment roadmap.
-
+Actively evolving with ongoing improvements in:
+- CI/CD pipelines
+- Infrastructure design
+- Observability and monitoring

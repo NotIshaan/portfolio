@@ -108,7 +108,7 @@ docker-compose up --build
 ## Deployment
 - **Frontend**: Vercel
 - **Backend**: Render (Docker-based deployment)
-- **Database**: Render PostgreSQL
+- **Database**: Railway PostgreSQL
 
 > [!NOTE]
 > Environment variables are used for secure configuration across environments.

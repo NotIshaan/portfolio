@@ -32,7 +32,7 @@ portfolio/
 - **psycopg2** (PostgreSQL integration)
 
 ### Database
-- **PostgreSQL** (Render)
+- **PostgreSQL** (Railway)
 - Custom schema (`portfolio_schema`)
 - Seeded production data
 
@@ -49,7 +49,7 @@ portfolio/
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓ *API Calls*  
 **Render (FastAPI Backend)**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓  
-**Render PostgreSQL (Database)**
+**Railway PostgreSQL (Database)**
 
 ## Features
 - Dynamic experience and project rendering from database
